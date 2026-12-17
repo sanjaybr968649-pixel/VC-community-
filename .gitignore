@@ -1,0 +1,5 @@
+node_modules/
+vc-community.sqlite
+vc-community.sqlite-shm
+vc-community.sqlite-wal
+.env

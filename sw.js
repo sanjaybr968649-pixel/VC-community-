@@ -1,4 +1,4 @@
-const CACHE_NAME = "vc-community-shell-v12";
+const CACHE_NAME = "vc-community-shell-v13";
 const FILES = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.json", "./icon.svg"];
 
 self.addEventListener("install", event => {

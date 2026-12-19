@@ -26,3 +26,6 @@
 .dm-time{font-size:11px;color:var(--muted);white-space:nowrap;align-self:center}
 .dm-unread-dot{width:9px;height:9px;border-radius:50%;background:#3897f0;flex:0 0 9px;margin-left:2px}
 .chat-row.has-unread .dm-copy b,.chat-row.has-unread .dm-copy small{color:var(--text);font-weight:750}
+
+/* DM media picker and scheduled send controls */
+.attach-label{display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:#30264d;border:1px solid #51466d;color:var(--accent);font-size:27px;cursor:pointer}.send input[type="file"][hidden]{display:none!important}.chat-media-preview{margin:10px 0;padding:10px 13px;border:1px solid #51466d;border-radius:12px;background:#24243a;color:var(--text);font-size:13px;overflow-wrap:anywhere}.chat-clear-media{display:none;margin:4px 0 8px;padding:8px 12px;font-size:12px}.chat-clear-media.show{display:inline-block}.schedule-label{display:block;margin:10px 0 4px;color:var(--muted);font-size:12px}.schedule-label input{max-width:100%;margin-top:6px}

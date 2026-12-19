@@ -1,1 +1,16 @@
-{"name":"vc-community","version":"0.2.0","private":true,"main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"bcryptjs":"^2.4.3","express":"^4.21.2","pg":"^8.13.1","cloudinary":"^2.7.0"}}
+{
+  "name": "vc-community",
+  "version": "0.2.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "pg": "^8.13.1",
+    "cloudinary": "^2.7.0",
+    "web-push": "^3.6.7"
+  }
+}

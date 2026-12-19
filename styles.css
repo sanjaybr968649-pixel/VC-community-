@@ -162,3 +162,5 @@ body.chat-fullscreen #sendStatus{font-size:11px;min-height:0}
 .chat-options h3{font-size:16px;color:var(--text)}
 #saveChatPreferences{width:100%;margin:10px 0;padding:12px;font-weight:700}
 @media(max-width:480px){.conversation-head{gap:6px;padding:10px 8px}.chat-customize-button{font-size:11px;padding:8px 7px}.conversation-head #closeChat{font-size:11px;padding:8px 7px}.chat-options{margin:6px 0 10px;padding:12px;max-height:38dvh}}
+
+#chatPreferencesStatus{display:block;min-height:24px;margin:5px 0 8px;font-size:13px;line-height:1.4;overflow-wrap:anywhere}#saveChatPreferences{display:block!important;visibility:visible!important;opacity:1!important;min-height:46px;border-radius:12px;cursor:pointer}#saveChatPreferences:disabled{opacity:.75;cursor:wait}

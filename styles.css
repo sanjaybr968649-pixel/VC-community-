@@ -213,3 +213,9 @@ body.chat-fullscreen #sendStatus{font-size:11px;min-height:0}
   #feedPosts .post-card{padding:11px;border-radius:17px}
   #feedPosts .post-card img,#feedPosts .post-card video{max-height:68vh}
 }
+
+/* Profile media upload action */
+.profile-gallery-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 10px;padding:12px 14px;border:1px solid rgba(161,139,255,.18);border-radius:14px;background:linear-gradient(135deg,rgba(120,107,255,.10),rgba(230,75,230,.06))}
+.gallery-label{font-size:10px;font-weight:800;letter-spacing:1.5px;color:var(--muted)}
+#profileUploadMedia{padding:11px 14px;font-size:12px;border-radius:999px;white-space:nowrap}
+@media(max-width:380px){.profile-gallery-actions{padding:10px;gap:8px}#profileUploadMedia{font-size:11px;padding:10px 11px}}

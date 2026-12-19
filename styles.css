@@ -219,3 +219,6 @@ body.chat-fullscreen #sendStatus{font-size:11px;min-height:0}
 .gallery-label{font-size:10px;font-weight:800;letter-spacing:1.5px;color:var(--muted)}
 #profileUploadMedia{padding:11px 14px;font-size:12px;border-radius:999px;white-space:nowrap}
 @media(max-width:380px){.profile-gallery-actions{padding:10px;gap:8px}#profileUploadMedia{font-size:11px;padding:10px 11px}}
+
+/* Group chat controls, matching existing VC Community theme */
+.group-create-row{display:flex;justify-content:flex-end;margin:12px 0}.group-create-form{padding:14px;margin:10px 0 18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);display:grid;gap:10px}.group-create-form.hidden{display:none}.group-create-form label{display:grid;gap:6px;color:var(--muted);font-size:12px}.group-create-form input{width:100%;box-sizing:border-box}.group-create-form small{color:var(--muted)}.group-section-title{font-size:15px;margin:18px 0 8px}

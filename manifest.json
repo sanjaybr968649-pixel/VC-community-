@@ -1,11 +1,20 @@
 {
+  "id": "./",
   "name": "VC Community",
-  "short_name": "VC Community",
-  "description": "A private friends messaging space.",
+  "short_name": "VC",
+  "description": "Your private friends and messaging community.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1220",
+  "orientation": "portrait",
+  "background_color": "#08111f",
   "theme_color": "#101827",
-  "icons": []
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }

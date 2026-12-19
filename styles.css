@@ -155,3 +155,10 @@ body.chat-fullscreen #sendStatus{font-size:11px;min-height:0}
   body.chat-fullscreen #sendForm .attach-label{width:34px;flex-basis:34px}
   body.chat-fullscreen #sendForm button.primary{padding:10px 9px;font-size:12px}
 }
+
+/* Clear, mobile-friendly chat customization entry */
+.chat-customize-button{white-space:nowrap;font-size:12px;padding:9px 10px;min-width:max-content}
+.chat-options{max-height:42dvh;overflow-y:auto;overscroll-behavior:contain;position:relative;z-index:3}
+.chat-options h3{font-size:16px;color:var(--text)}
+#saveChatPreferences{width:100%;margin:10px 0;padding:12px;font-weight:700}
+@media(max-width:480px){.conversation-head{gap:6px;padding:10px 8px}.chat-customize-button{font-size:11px;padding:8px 7px}.conversation-head #closeChat{font-size:11px;padding:8px 7px}.chat-options{margin:6px 0 10px;padding:12px;max-height:38dvh}}

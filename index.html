@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827"><title>VC Community</title>
+<meta name="theme-color" content="#101827"><meta name="description" content="VC Community — your private friends and messaging space."><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.svg"><title>VC Community</title>
 <link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <main class="shell">
-<header class="top"><div class="logo">VC</div><div><b>VC Community</b><small>Friends • Private messaging</small></div><span class="top-tag">COMMUNITY</span></header>
+<header class="top"><img class="logo" src="icon.svg" alt="VC Community logo"><div><b>VC Community</b><small>Friends • Private messaging</small></div><button id="installApp" class="top-tag" hidden>INSTALL APP</button><span class="top-tag">COMMUNITY</span></header>
 <section id="auth" class="panel auth-panel">
 <div class="tabs"><button class="tab active" data-view="login">Login</button><button class="tab" data-view="register">Create account</button></div>
 <form id="authForm"><h1 id="formTitle">Welcome back</h1><p id="formHint">Login with your approved account.</p>
@@ -26,5 +26,5 @@
 <div id="admin" class="panel hidden"><div class="section-head"><div><span class="eyebrow">ADMIN</span><h2>Account approvals</h2></div><span class="round-icon">✓</span></div><p>Approve new account requests to let them join the community.</p><div id="pendingUsers"></div></div>
 </section>
 <footer>VC Community • Your friends, your community</footer>
-</main><script src="app.js"></script>
+</main><script src="app.js"></script><script>let installPrompt;const installButton=document.getElementById("installApp");window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e;installButton.hidden=false});installButton.addEventListener("click",async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;installButton.hidden=true});window.addEventListener("appinstalled",()=>installButton.hidden=true);if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script>
 </body></html>

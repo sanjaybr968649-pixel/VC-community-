@@ -273,3 +273,6 @@ input,select,textarea{background:rgba(8,12,23,.42)!important;border-color:rgba(2
 .brand-intro.intro-done{pointer-events:none;animation:introExit .45s ease forwards}
 @keyframes logoReveal{to{opacity:1;transform:scale(1) rotate(0)}}@keyframes nameReveal{to{opacity:1;transform:translateY(0)}}@keyframes orbitSpin{to{transform:rotate(360deg)}}@keyframes glowSweep{to{left:120%;opacity:0}}@keyframes introFade{0%,75%{opacity:1}100%{opacity:1}}@keyframes introExit{to{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){.brand-intro,.intro-logo,.intro-name,.intro-orbit,.intro-glow{animation-duration:.2s!important}}
+
+/* Chat message emoji reactions */
+.message-reactions{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}.reaction-button,.reaction-count{border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.07);padding:3px 8px;font-size:13px;cursor:pointer;color:inherit}.reaction-count.mine{border-color:#a78bfa;background:rgba(139,92,246,.22)}.reaction-button:active,.reaction-count:active{transform:scale(.96)}
